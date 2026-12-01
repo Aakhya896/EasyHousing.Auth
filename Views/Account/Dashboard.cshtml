@@ -1,0 +1,74 @@
+
+@{
+    Layout = null;
+}
+<div class="dashboard-layout">
+
+    <nav class="navbar-custom">
+
+        <div class="logo">
+            Authentication System
+        </div>
+
+        <a asp-action="Logout"
+           class="logout-btn">
+            Logout
+        </a>
+
+    </nav>
+
+    <div class="dashboard-container">
+
+        <div class="hero-card">
+
+            <h1>
+                Welcome to Your Dashboard
+            </h1>
+
+            <p>
+                Glad to see you again.
+            </p>
+
+        </div>
+
+        <div class="info-grid">
+
+            <div class="info-card">
+
+                <h3>User Information</h3>
+
+                <p>
+                    <strong>Name:</strong>
+                    @ViewBag.UserName
+                </p>
+
+                <br />
+
+                <p>
+                    <strong>Email:</strong>
+                    @ViewBag.Email
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <h3>Account Status</h3>
+
+                <p>
+                    ✅ Successfully Authenticated
+                </p>
+
+                <br />
+
+                <p>
+                    Registration and Login System Active
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
